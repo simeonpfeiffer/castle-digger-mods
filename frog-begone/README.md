@@ -4,6 +4,17 @@ Removes the Frog once and for all, so you can finally play in peace without anot
 
 ![Frogs are banned](frog-begone.png)
 
+# Installation
+
+* Open the in-game settings using the cogwheel button at the bottom of the screen.
+* Click on 'Mods'
+* Add this URL in the window that just opened:
+
+```https://raw.githubusercontent.com/simeonpfeiffer/castle-digger-mods/refs/heads/main/frog-begone/mod-pack.json```
+
+* Click on 'Add Mod'
+* Reload the game. Done.
+
 # Why??? I love Harald the herald!
 
 Honestly, this is just another example mod. But maybe some people might actually find a use in this one.
