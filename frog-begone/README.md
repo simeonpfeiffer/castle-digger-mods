@@ -28,4 +28,4 @@ Honestly, this is just another example mod. But maybe some people might actually
 
 # License
 
-CC0: You may with the code in this repository whatever you want. No terms.
+CC0: You may do with the code in this repository whatever you want. No terms.
