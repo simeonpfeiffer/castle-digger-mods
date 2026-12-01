@@ -2,18 +2,25 @@
 
 Removes the Frog once and for all, so you can finally play in peace without another Clippy, Navi, or Chirpy popping up to tell you things you already know.
 
-![Frogs are banned](frog-begone.png)
-
 # Installation
 
-* Open the in-game settings using the cogwheel button at the bottom of the screen.
-* Click on 'Mods'
-* Add this URL in the window that just opened:
+1. Open the in-game settings (cogwheel button at the bottom of the screen).
+2. Click on 'Mods', then add this URL:
 
 ```https://raw.githubusercontent.com/simeonpfeiffer/castle-digger-mods/refs/heads/main/frog-begone/mod-pack.json```
 
-* Click on 'Add Mod'
-* Reload the game. Done.
+3. Click on 'Add Mod'
+4. Reload the game. Done.
+
+# Uninstallation / Revert
+
+1. Open the in-game settings (cogwheel button at the bottom of the screen).
+2. Delete the mod from the list.
+3. Reload the game. Done.
+
+
+![Frogs are banned](frog-begone.png)
+
 
 # Why??? I love Harald the herald!
 
