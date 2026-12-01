@@ -16,7 +16,7 @@ Removes the Frog once and for all, so you can finally play in peace without anot
 
 1. Open the in-game settings (cogwheel button at the bottom of the screen).
 2. Delete the mod from the list.
-3. Reload the game. Done.
+3. Reload the game. Done. Frog begone!
 
 
 ![Frogs are banned](frog-begone.png)
