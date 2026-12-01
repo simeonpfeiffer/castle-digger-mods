@@ -1,0 +1,10 @@
+{
+    "type": "ModPack",
+    "items": [
+        "https://raw.githubusercontent.com/simeonpfeiffer/castle-digger-mods/refs/heads/main/locales-overwrite.json",
+        "https://raw.githubusercontent.com/simeonpfeiffer/castle-digger-mods/refs/heads/main/frog-begone.css"
+    ],
+    "name": "Frog begone!",
+    "author": "Tarte",
+    "description": "Removes the Frog once and for all, so you can finally play in peace without another Clippy, Navi, or Chirpy popping up to tell you things you already know."
+}
