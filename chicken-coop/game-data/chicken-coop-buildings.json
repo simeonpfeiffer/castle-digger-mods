@@ -1,0 +1,87 @@
+{
+  "type": "PrefabBuildings",
+  "items": {
+    "building-chicken-coop": {
+      "name": "Chicken Coop",
+      "description": "The chickens turn surplus feed into eggs or feathers. Neighbouring farmsteads benefit from its dung (+50% food output).",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 10
+        },
+        {
+          "resource": "wood",
+          "value": 10
+        },
+        {
+          "resource": "food",
+          "value": 10
+        }
+      ],
+      "time": 120,
+      "imageName": [
+        "chicken-coop/buildings/webp/chicken-coop.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 1,
+      "special": {
+        "production": [
+          {
+            "resource": "food",
+            "value": "10",
+            "time": "60",
+            "costResource": [
+              "food"
+            ],
+            "costValue": [
+              5
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 60
+          },
+          {
+            "resource": "textiles",
+            "value": "1",
+            "time": "60",
+            "costResource": [
+              "food"
+            ],
+            "costValue": [
+              5
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 60
+          }
+        ],
+        "vicinityAura": {
+          "name": "vicinity-building-chicken-coop",
+          "properties": [
+            "production.value"
+          ],
+          "additions": [
+            0
+          ],
+          "multiplierBonuses": [
+            0.5
+          ],
+          "appliesTo": [
+            "building-farmstead"
+          ]
+        }
+      },
+      "priceInDenar": 120
+    }
+  }
+}

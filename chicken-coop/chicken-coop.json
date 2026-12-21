@@ -1,0 +1,12 @@
+{
+  "type": "ModPack",
+  "name": "Chicken Coop",
+  "description": "A chicken coop, two regular innovations, Golden Eggs, and Camila the stone chicken keepsake.",
+  "items": [
+    "https://dev.castle-digger.com/chicken-coop/game-data/chicken-coop-buildings.json",
+    "https://dev.castle-digger.com/chicken-coop/game-data/chicken-coop-innovations.json",
+    "https://dev.castle-digger.com/chicken-coop/game-data/chicken-coop-ultimate-building.json",
+    "https://dev.castle-digger.com/chicken-coop/game-data/chicken-coop-person.json",
+    "https://dev.castle-digger.com/chicken-coop/game-data/chicken-coop-adventure.json"
+  ]
+}

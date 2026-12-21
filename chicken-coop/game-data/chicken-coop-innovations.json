@@ -1,0 +1,88 @@
+{
+  "type": "Innovations",
+  "items": {
+    "dungeon-ruin-innovations-chicken-coop-slot": {
+      "name": "More Nesting Boxes",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-chicken-coop"
+      ],
+      "target": "building",
+      "effectDescription": "The coop gains one additional worker slot.",
+      "properties": [
+        "slots"
+      ],
+      "additions": [
+        1
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "dungeon-ruin-innovations-chicken-coop-reach": {
+      "name": "More Dung (+1 Range)",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-chicken-coop"
+      ],
+      "target": "building",
+      "effectDescription": "The flock's vicinity bonus reaches one tile further.",
+      "properties": [
+        "vicinity-aura-range"
+      ],
+      "additions": [
+        2
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ultimate-building-chicken-coop": {
+      "name": "Golden Eggs",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-chicken-coop"
+      ],
+      "target": "building",
+      "effectDescription": "New recipe: Sprinkle some gold coin into the chicken feed for colorful eggs. Simple-minded subjects will pay good money, hoping to hatch their own hens.",
+      "properties": [
+        "add-recipe"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "recipes": [
+        {
+          "resource": "money-florin",
+          "value": 2,
+          "time": 3600,
+          "costResource": [
+            "food",
+            "money-florin"
+          ],
+          "costValue": [
+            200,
+            1
+          ],
+          "requiredVicinityBonuses": [],
+          "progress": 0,
+          "ready": false,
+          "currentStorage": 0,
+          "maxStorage": 60
+        }
+      ]
+    }
+  }
+}

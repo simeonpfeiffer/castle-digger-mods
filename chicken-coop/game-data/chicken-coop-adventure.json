@@ -1,0 +1,121 @@
+{
+  "type": "PrefabAdventures",
+  "items": {
+    "farmer-request-assistance-chicken": {
+      "type": "quest",
+      "names": [
+        "Help the Neighbouring Village",
+        "The Village That Cried Chicken",
+        "A Fowl Request"
+      ],
+      "coordinates": [
+        {
+          "x": 477,
+          "y": 1141,
+          "region": "region-west"
+        },
+        {
+          "x": 498,
+          "y": 1123,
+          "region": "region-west"
+        },
+        {
+          "x": 485,
+          "y": 1129,
+          "region": "region-west"
+        }
+      ],
+      "imageNamePreview": [
+        "chicken-coop/adventures/webp/preview-chicken-coop-camila-1.webp"
+      ],
+      "imageNameGood": [
+        "chicken-coop/adventures/webp/chicken-coop-camila-good.webp"
+      ],
+      "imageNameBad": [
+        "chicken-coop/adventures/webp/chicken-coop-camila-bad.webp"
+      ],
+      "preview": "A villager lost his chicken. Is he for real?",
+      "good": [
+        "The missing prize hen turned out to be a tiny stone pendant. [We] found it under a blanket, and accepted it as payment. The other villagers were quite delighted to see it go."
+      ],
+      "bad": [
+        "[We] searched for the chicken everywhere and found only one very confused goat. The villager insisted [we] should keep looking. [We] left.",
+        "[We] arrived to find lots of chicken. The one we set out to find was not there. [We] left without much of a reward."
+      ],
+      "found_person": [
+        "The original villager came running after [us]. 'Her name is Camila,' he cried. 'She does not lay eggs, but she listens.' Please take good care of her!"
+      ],
+      "found_person_multiple": [
+        ""
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": "special-camila",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "randomChance": 0.5,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 1,
+          "maxAmount": 3
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 0,
+          "maxAmount": 3
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": 0,
+          "maxAmount": 1
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true,
+          "content": "</em> tripped and was <em>wounded"
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 3,
+        "skillForager": 1,
+        "skillWorker": 2
+      },
+      "helpfulTraits": [
+        "creative",
+        "stubborn",
+        "animal"
+      ],
+      "requiredPersonsMin": 6,
+      "requiredPersonsMax": 6,
+      "duration": 1200,
+      "powerLevelMin": 200,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": "farmer-request-assistance"
+    }
+  }
+}
