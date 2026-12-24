@@ -26,13 +26,13 @@
         }
       ],
       "imageNamePreview": [
-        "https://github.com/simeonpfeiffer/castle-digger-mods/blob/main/chicken-coop/adventures/webp/preview-chicken-coop-camila-1.webp"
+        "https://raw.githubusercontent.com/simeonpfeiffer/castle-digger-mods/refs/heads/main/chicken-coop/adventures/webp/preview-chicken-coop-camila-1.webp"
       ],
       "imageNameGood": [
-        "https://github.com/simeonpfeiffer/castle-digger-mods/blob/main/chicken-coop/adventures/webp/chicken-coop-camila-good.webp"
+        "https://raw.githubusercontent.com/simeonpfeiffer/castle-digger-mods/refs/heads/main/chicken-coop/adventures/webp/chicken-coop-camila-good.webp"
       ],
       "imageNameBad": [
-        "https://github.com/simeonpfeiffer/castle-digger-mods/blob/main/chicken-coop/adventures/webp/chicken-coop-camila-bad.webp"
+        "https://raw.githubusercontent.com/simeonpfeiffer/castle-digger-mods/refs/heads/main/chicken-coop/adventures/webp/chicken-coop-camila-bad.webp"
       ],
       "preview": "A villager lost his chicken. Is he for real?",
       "good": [

@@ -22,7 +22,7 @@
       ],
       "time": 120,
       "imageName": [
-        "https://github.com/simeonpfeiffer/castle-digger-mods/blob/main/chicken-coop/buildings/webp/chicken-coop.webp"
+        "https://raw.githubusercontent.com/simeonpfeiffer/castle-digger-mods/refs/heads/main/chicken-coop/buildings/webp/chicken-coop.webp"
       ],
       "additionalClass": "",
       "isEmpty": false,
