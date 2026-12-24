@@ -16,7 +16,7 @@
       "wageMultiplier": 0,
       "flavorText": "A small chicken-shaped keepsake. She is an excellent listener.",
       "bgColor": "#96855a",
-      "imageName": "https://raw.githubusercontent.com/simeonpfeiffer/castle-digger-mods/refs/heads/main/chicken-coop/buildings/webp/chicken-coop.webp",
+      "imageName": "https://raw.githubusercontent.com/simeonpfeiffer/castle-digger-mods/refs/heads/main/chicken-coop/portraits/webp/special-camila.webp",
       "invisibleTags": [
         "canNotLevel",
         "canNotBeBuffed",
